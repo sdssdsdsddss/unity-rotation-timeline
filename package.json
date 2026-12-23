@@ -1,0 +1,24 @@
+{
+  "name": "com.sdasd.rotation-playback",
+  "displayName": "Absolute-Time Rotation Playback",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Frame-rate-independent seekable rotation timeline with bounded angular integration.",
+  "license": "MIT",
+  "author": {
+    "name": "sdssdsdsddss",
+    "url": "https://github.com/sdssdsdsddss"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sdssdsdsddss/unity-rotation-timeline.git"
+  },
+  "documentationUrl": "https://github.com/sdssdsdsddss/unity-rotation-timeline#readme",
+  "samples": [
+    {
+      "displayName": "Quick Start",
+      "description": "Minimal Unity integration example",
+      "path": "Samples~/Quick Start"
+    }
+  ]
+}
